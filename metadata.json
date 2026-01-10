@@ -1,0 +1,9 @@
+{
+  "name": "BlueMesh - İnternetsiz Əlaqə",
+  "description": "Bluetooth və yerli şəbəkə üzərindən internetsiz yazışma, video zəng və fayl paylaşımı platforması.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
